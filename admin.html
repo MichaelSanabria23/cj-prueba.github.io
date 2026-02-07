@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración | CJ Courier Internacional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚚</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar / Menú lateral -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <h1><i class="fas fa-shipping-fast"></i> CJ Courier</h1>
+                    <p class="logo-subtitle">Panel de Administración</p>
+                </div>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <ul>
+                    <li class="active">
+                        <a href="#dashboard">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#usuarios">
+                            <i class="fas fa-users"></i>
+                            <span>Usuarios</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#paquetes">
+                            <i class="fas fa-box"></i>
+                            <span>Paquetes</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#seguimiento">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Seguimiento</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#reportes">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Reportes</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#configuracion">
+                            <i class="fas fa-cog"></i>
+                            <span>Configuración</span>
+                        </a>
+                    </li>
+                    <li class="logout">
+                        <a href="#logout" id="logout-btn">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Cerrar sesión</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="user-details">
+                        <p class="user-name">Administrador</p>
+                        <p class="user-role">Super Admin</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="main-content" id="main-content">
+            <!-- Header principal -->
+            <header class="main-header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2 id="page-title">Dashboard</h2>
+                </div>
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="date-display">
+                        <span id="current-date"></span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Sección de contenido -->
+            <div class="content-wrapper">
+                <!-- Dashboard -->
+                <section id="dashboard" class="content-section active">
+                    <div class="section-header">
+                        <h3>Resumen General</h3>
+                        <p>Estadísticas y métricas del sistema</p>
+                    </div>
+                    
+                    <div class="cards-container">
+                        <div class="card">
+                            <div class="card-icon" style="background-color: rgba(122, 15, 20, 0.1);">
+                                <i class="fas fa-users" style="color: #7A0F14;"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Usuarios Registrados</h4>
+                                <p class="card-number" id="user-count">1,245</p>
+                                <p class="card-trend"><i class="fas fa-arrow-up"></i> 5% este mes</p>
+                            </div>
+                        </div>
+                        
+                        <div class="card">
+                            <div class="card-icon" style="background-color: rgba(122, 15, 20, 0.1);">
+                                <i class="fas fa-shipping-fast" style="color: #7A0F14;"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Paquetes en Tránsito</h4>
+                                <p class="card-number" id="transit-count">347</p>
+                                <p class="card-trend"><i class="fas fa-arrow-up"></i> 12% esta semana</p>
+                            </div>
+                        </div>
+                        
+                        <div class="card">
+                            <div class="card-icon" style="background-color: rgba(122, 15, 20, 0.1);">
+                                <i class="fas fa-check-circle" style="color: #7A0F14;"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Paquetes Entregados</h4>
+                                <p class="card-number" id="delivered-count">2,891</p>
+                                <p class="card-trend"><i class="fas fa-arrow-up"></i> 8% este mes</p>
+                            </div>
+                        </div>
+                        
+                        <div class="card">
+                            <div class="card-icon" style="background-color: rgba(122, 15, 20, 0.1);">
+                                <i class="fas fa-exclamation-triangle" style="color: #7A0F14;"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Paquetes en Revisión</h4>
+                                <p class="card-number" id="review-count">23</p>
+                                <p class="card-trend"><i class="fas fa-arrow-down"></i> 3% esta semana</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="recent-activity">
+                        <div class="section-header">
+                            <h3>Actividad Reciente</h3>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Nuevo usuario registrado:</strong> María González</p>
+                                    <span class="activity-time">Hace 15 minutos</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-box"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Paquete entregado:</strong> #CJ-78945-201</p>
+                                    <span class="activity-time">Hace 2 horas</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Actualización de ubicación:</strong> #CJ-56732-109</p>
+                                    <span class="activity-time">Hace 5 horas</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Paquete retenido en aduana:</strong> #CJ-43210-876</p>
+                                    <span class="activity-time">Hace 1 día</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Gestión de Usuarios -->
+                <section id="usuarios" class="content-section">
+                    <div class="section-header">
+                        <h3>Gestión de Usuarios</h3>
+                        <p>Administración de usuarios registrados en el sistema</p>
+                        <button class="btn-add" id="add-user-btn">
+                            <i class="fas fa-user-plus"></i> Agregar Usuario
+                        </button>
+                    </div>
+                    
+                    <div class="table-container">
+                        <table class="data-table" id="users-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nombre y Apellido</th>
+                                    <th>Email</th>
+                                    <th>Ciudad</th>
+                                    <th>Fecha de Registro</th>
+                                    <th>Estado</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Los datos se cargarán dinámicamente -->
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="table-footer">
+                        <div class="pagination-info">
+                            Mostrando <span id="users-start">1</span>-<span id="users-end">10</span> de <span id="users-total">1245</span> usuarios
+                        </div>
+                        <div class="pagination-controls">
+                            <button class="pagination-btn" id="prev-page"><i class="fas fa-chevron-left"></i></button>
+                            <span class="page-numbers" id="page-numbers">1 de 125</span>
+                            <button class="pagination-btn" id="next-page"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Gestión de Paquetes -->
+                <section id="paquetes" class="content-section">
+                    <div class="section-header">
+                        <h3>Gestión de Paquetes</h3>
+                        <p>Administración y seguimiento de paquetes en el sistema</p>
+                        <button class="btn-add" id="add-package-btn">
+                            <i class="fas fa-box"></i> Agregar Paquete
+                        </button>
+                    </div>
+                    
+                    <div class="filters">
+                        <div class="filter-group">
+                            <label for="status-filter">Filtrar por estado:</label>
+                            <select id="status-filter">
+                                <option value="all">Todos los estados</option>
+                                <option value="transit">En tránsito</option>
+                                <option value="delivered">Entregado</option>
+                                <option value="review">En revisión</option>
+                                <option value="pending">Pendiente</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="search-package">Buscar:</label>
+                            <input type="text" id="search-package" placeholder="Código de seguimiento o usuario...">
+                        </div>
+                    </div>
+                    
+                    <div class="table-container">
+                        <table class="data-table" id="packages-table">
+                            <thead>
+                                <tr>
+                                    <th>Código de Seguimiento</th>
+                                    <th>Usuario Asociado</th>
+                                    <th>Tipo de Envío</th>
+                                    <th>Estado</th>
+                                    <th>Ubicación Actual</th>
+                                    <th>Fecha de Ingreso</th>
+                                    <th>Fecha Estimada</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Los datos se cargarán dinámicamente -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Seguimiento -->
+                <section id="seguimiento" class="content-section">
+                    <div class="section-header">
+                        <h3>Seguimiento de Paquetes</h3>
+                        <p>Sistema de seguimiento en tiempo real</p>
+                    </div>
+                    
+                    <div class="tracking-container">
+                        <div class="tracking-search">
+                            <input type="text" id="tracking-code" placeholder="Ingrese código de seguimiento (ej: CJ-12345-678)">
+                            <button class="btn-primary" id="track-btn">
+                                <i class="fas fa-search"></i> Rastrear Paquete
+                            </button>
+                        </div>
+                        
+                        <div class="tracking-result" id="tracking-result">
+                            <div class="tracking-info">
+                                <p>Ingrese un código de seguimiento válido para ver el estado del paquete.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tracking-map">
+                            <h4>Ruta de Envío</h4>
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p>Visualización de ruta de envío</p>
+                                <p class="map-note">(Integrar con Google Maps API para visualización en tiempo real)</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Reportes -->
+                <section id="reportes" class="content-section">
+                    <div class="section-header">
+                        <h3>Reportes y Estadísticas</h3>
+                        <p>Análisis de datos y métricas del sistema</p>
+                    </div>
+                    
+                    <div class="reports-container">
+                        <div class="report-filters">
+                            <div class="filter-group">
+                                <label for="report-type">Tipo de Reporte:</label>
+                                <select id="report-type">
+                                    <option value="monthly">Mensual</option>
+                                    <option value="quarterly">Trimestral</option>
+                                    <option value="yearly">Anual</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <label for="report-period">Período:</label>
+                                <select id="report-period">
+                                    <option value="2023-09">Septiembre 2023</option>
+                                    <option value="2023-08">Agosto 2023</option>
+                                    <option value="2023-07">Julio 2023</option>
+                                </select>
+                            </div>
+                            <button class="btn-primary" id="generate-report">
+                                <i class="fas fa-chart-line"></i> Generar Reporte
+                            </button>
+                        </div>
+                        
+                        <div class="charts-container">
+                            <div class="chart-card">
+                                <h4>Envíos por Tipo</h4>
+                                <div class="chart-placeholder">
+                                    <canvas id="shipping-type-chart"></canvas>
+                                </div>
+                            </div>
+                            <div class="chart-card">
+                                <h4>Paquetes por Estado</h4>
+                                <div class="chart-placeholder">
+                                    <canvas id="package-status-chart"></canvas>
+                                </div>
+                            </div>
+                            <div class="chart-card full-width">
+                                <h4>Envíos Mensuales</h4>
+                                <div class="chart-placeholder">
+                                    <canvas id="monthly-shipments-chart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="report-actions">
+                            <button class="btn-secondary">
+                                <i class="fas fa-download"></i> Exportar a PDF
+                            </button>
+                            <button class="btn-secondary">
+                                <i class="fas fa-file-excel"></i> Exportar a Excel
+                            </button>
+                            <button class="btn-secondary">
+                                <i class="fas fa-print"></i> Imprimir Reporte
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Configuración -->
+                <section id="configuracion" class="content-section">
+                    <div class="section-header">
+                        <h3>Configuración del Sistema</h3>
+                        <p>Personalización y ajustes del panel administrativo</p>
+                    </div>
+                    
+                    <div class="settings-container">
+                        <div class="settings-tabs">
+                            <button class="settings-tab active" data-tab="general">General</button>
+                            <button class="settings-tab" data-tab="security">Seguridad</button>
+                            <button class="settings-tab" data-tab="notifications">Notificaciones</button>
+                            <button class="settings-tab" data-tab="api">API</button>
+                        </div>
+                        
+                        <div class="settings-content">
+                            <div class="settings-panel active" id="general-panel">
+                                <h4>Configuración General</h4>
+                                <form id="general-settings-form">
+                                    <div class="form-group">
+                                        <label for="company-name">Nombre de la Empresa:</label>
+                                        <input type="text" id="company-name" value="CJ Courier Internacional">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="timezone">Zona Horaria:</label>
+                                        <select id="timezone">
+                                            <option value="America/Mexico_City">Ciudad de México (UTC-6)</option>
+                                            <option value="America/Bogota">Bogotá (UTC-5)</option>
+                                            <option value="America/Lima">Lima (UTC-5)</option>
+                                            <option value="America/Santiago">Santiago (UTC-4)</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="items-per-page">Elementos por página:</label>
+                                        <input type="number" id="items-per-page" min="5" max="100" value="10">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="date-format">Formato de fecha:</label>
+                                        <select id="date-format">
+                                            <option value="dd/mm/yyyy">DD/MM/AAAA</option>
+                                            <option value="mm/dd/yyyy">MM/DD/AAAA</option>
+                                            <option value="yyyy-mm-dd">AAAA-MM-DD</option>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="btn-primary">Guardar Cambios</button>
+                                </form>
+                            </div>
+                            
+                            <div class="settings-panel" id="security-panel">
+                                <h4>Configuración de Seguridad</h4>
+                                <form id="security-settings-form">
+                                    <div class="form-group">
+                                        <label for="session-timeout">Tiempo de sesión (minutos):</label>
+                                        <input type="number" id="session-timeout" min="5" max="240" value="30">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="password-expiry">Caducidad de contraseña (días):</label>
+                                        <input type="number" id="password-expiry" min="0" max="365" value="90">
+                                        <small>0 = sin caducidad</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="max-login-attempts">Intentos de inicio de sesión máximos:</label>
+                                        <input type="number" id="max-login-attempts" min="1" max="10" value="5">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>
+                                            <input type="checkbox" id="two-factor-auth">
+                                            Habilitar autenticación de dos factores
+                                        </label>
+                                    </div>
+                                    <button type="submit" class="btn-primary">Guardar Configuración</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-bottom">
+                    <p>&copy; 2023 CJ Courier Internacional. Todos los derechos reservados.</p>
+                    <p class="footer-version">v2.1.0 | Panel de Administración</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Modal para formularios -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="modal">
+            <div class="modal-header">
+                <h3 id="modal-title">Título del Modal</h3>
+                <button class="modal-close" id="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Contenido dinámico del modal -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CJ Courier - Casillero Internacional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <!-- Contenedor principal -->
+    <div class="login-container">
+        <!-- Logo -->
+        <div class="logo-container">
+            <i class="fas fa-shipping-fast logo-icon"></i>
+            <h1 class="logo-text">CJ Courier</h1>
+            <p class="logo-subtitle">Casillero Internacional</p>
+        </div>
+
+        <!-- Formulario de Login -->
+        <div class="form-container">
+            <h2 class="form-title">Iniciar Sesión</h2>
+            <p class="form-subtitle">Accede a tu cuenta para rastrear envíos</p>
+
+            <form id="loginForm" class="login-form">
+                <!-- Campo Usuario/Email -->
+                <div class="input-group">
+                    <label for="username">
+                        <i class="fas fa-user"></i>
+                        Usuario o Email
+                    </label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        placeholder="usuario@email.com"
+                        autocomplete="username"
+                    >
+                    <div class="error-message" id="username-error"></div>
+                </div>
+
+                <!-- Campo Contraseña -->
+                <div class="input-group">
+                    <label for="password">
+                        <i class="fas fa-lock"></i>
+                        Contraseña
+                    </label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="••••••••"
+                        autocomplete="current-password"
+                    >
+                    <div class="error-message" id="password-error"></div>
+                </div>
+
+                <!-- Recordar sesión -->
+                <div class="remember-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="remember" name="remember">
+                        <span class="custom-checkbox"></span>
+                        Recordar mi sesión
+                    </label>
+                </div>
+
+                <!-- Botón de Login -->
+                <button type="submit" id="loginBtn" class="login-btn">
+                    <span class="btn-text">Iniciar Sesión</span>
+                    <span class="btn-icon"><i class="fas fa-sign-in-alt"></i></span>
+                </button>
+
+                <!-- Mensaje de error general -->
+                <div id="form-error" class="form-error"></div>
+            </form>
+
+            <!-- Link para crear cuenta -->
+            <div class="register-link">
+                <p>¿No tienes una cuenta? <a href="#" id="registerBtn">Crear cuenta</a></p>
+            </div>
+
+            <!-- Información adicional -->
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>Cobertura Global</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Envíos Seguros</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-bolt"></i>
+                    <span>Rápido y Eficiente</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="login-footer">
+            <p>&copy; 2023 CJ Courier International. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Ayuda</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Overlay de carga -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-content">
+            <i class="fas fa-circle-notch loading-spinner"></i>
+            <div class="loading-text">Procesando tu solicitud</div>
+            <div class="loading-subtext">CJ Courier - Casillero Internacional</div>
+        </div>
+    </div>
+
+    <!-- Modal de Registro (inicialmente oculto) -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Crear Nueva Cuenta</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Para crear una cuenta, por favor contacta con nuestro equipo de soporte:</p>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +1 (800) 555-1234</p>
+                    <p><i class="fas fa-envelope"></i> soporte@cjcourier.com</p>
+                </div>
+                <p class="modal-note">O visítanos en nuestra oficina principal para completar el registro.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn cancel-btn">Cerrar</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/login.js"></script>
+</body>
+</html>

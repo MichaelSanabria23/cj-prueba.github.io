@@ -1,0 +1,905 @@
+/* ==========================================================================
+   ESTILOS GENERALES - CJ Courier Internacional
+   ========================================================================== */
+
+/* Reset y configuración base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta de colores corporativos */
+    --color-bordo: #7A0F14;
+    --color-bordo-light: rgba(122, 15, 20, 0.1);
+    --color-bordo-dark: #5a0b0f;
+    --color-gris-light: #F2F2F2;
+    --color-gris-medium: #B5B5B5;
+    --color-gris-dark: #333333;
+    --color-white: #FFFFFF;
+    
+    /* Tipografía */
+    --font-primary: 'Poppins', sans-serif;
+    
+    /* Espaciado */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 3rem;
+    --spacing-xl: 4rem;
+    
+    /* Bordes */
+    --border-radius: 8px;
+    --border-radius-lg: 12px;
+    
+    /* Anchos máximos */
+    --max-width-sm: 100%;
+    --max-width-md: 720px;
+    --max-width-lg: 960px;
+    --max-width-xl: 1200px;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--font-primary);
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-gris-dark);
+    background-color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Contenedor principal - CENTRADO PERFECTO */
+.container {
+    width: 100%;
+    max-width: var(--max-width-xl);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ==========================================================================
+   ENCABEZADO - CORREGIDO PARA CENTRADO
+   ========================================================================== */
+
+.main-header {
+    background-color: var(--color-white);
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--color-gris-light);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+}
+
+.main-header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+    width: 100%;
+    max-width: 600px;
+}
+
+.logo-icon {
+    background-color: var(--color-bordo);
+    color: var(--color-white);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    box-shadow: 0 4px 8px rgba(122, 15, 20, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.logo-icon:hover {
+    transform: scale(1.05);
+}
+
+.logo-text {
+    width: 100%;
+    text-align: center;
+}
+
+.logo-text h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-gris-dark);
+    margin-bottom: 4px;
+    line-height: 1.2;
+}
+
+.logo-text h1 span {
+    color: var(--color-bordo);
+}
+
+.tagline {
+    color: var(--color-gris-medium);
+    font-size: 0.9rem;
+    font-weight: 300;
+    margin-top: 4px;
+}
+
+.header-note {
+    background-color: var(--color-bordo-light);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--color-bordo);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.header-note p {
+    color: var(--color-bordo);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   NAVEGACIÓN - CORREGIDA PARA CENTRADO
+   ========================================================================== */
+
+.legal-nav {
+    background-color: var(--color-gris-light);
+    padding: var(--spacing-md) 0;
+    margin-bottom: var(--spacing-lg);
+    width: 100%;
+}
+
+.legal-nav .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.legal-nav h2 {
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-bordo);
+    text-align: center;
+    width: 100%;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    width: 100%;
+    max-width: 800px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--color-white);
+    color: var(--color-gris-dark);
+    text-decoration: none;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--border-radius);
+    border: 1px solid var(--color-gris-light);
+    transition: all 0.3s ease;
+    font-weight: 500;
+    min-width: 180px;
+    text-align: center;
+    flex: 1;
+}
+
+.nav-link:hover, .nav-link:focus {
+    background-color: var(--color-bordo);
+    color: var(--color-white);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(122, 15, 20, 0.15);
+}
+
+.nav-link i {
+    font-size: 1.2rem;
+}
+
+/* ==========================================================================
+   CONTENIDO LEGAL - CORREGIDO PARA CENTRADO
+   ========================================================================== */
+
+.legal-content {
+    padding-bottom: var(--spacing-xl);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.legal-content .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.legal-section {
+    background-color: var(--color-white);
+    border-radius: var(--border-radius-lg);
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-lg);
+    border: 1px solid var(--color-gris-light);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.legal-section:hover {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.section-header {
+    border-bottom: 2px solid var(--color-bordo);
+    padding-bottom: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.section-icon {
+    background-color: var(--color-bordo);
+    color: var(--color-white);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.legal-section h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-bordo);
+    margin-bottom: var(--spacing-xs);
+    text-align: center;
+    width: 100%;
+}
+
+.section-subtitle {
+    color: var(--color-gris-medium);
+    font-size: 0.9rem;
+    font-weight: 400;
+    text-align: center;
+    width: 100%;
+}
+
+.section-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    width: 100%;
+}
+
+.content-block {
+    background-color: var(--color-white);
+    border-left: 3px solid var(--color-bordo);
+    padding-left: var(--spacing-md);
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.content-block:hover {
+    border-left-width: 5px;
+    padding-left: calc(var(--spacing-md) - 2px);
+}
+
+.content-block h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--color-gris-dark);
+    margin-bottom: var(--spacing-xs);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.content-block h3 i {
+    color: var(--color-bordo);
+    font-size: 0.9rem;
+}
+
+.content-block p {
+    color: var(--color-gris-dark);
+    font-weight: 400;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.content-block strong {
+    color: var(--color-bordo);
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   FOOTER - CORREGIDO PARA CENTRADO
+   ========================================================================== */
+
+.main-footer {
+    background-color: var(--color-gris-dark);
+    color: var(--color-white);
+    margin-top: var(--spacing-xl);
+    width: 100%;
+}
+
+.footer-top {
+    padding: var(--spacing-lg) 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+}
+
+.footer-top .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--spacing-lg);
+    width: 100%;
+}
+
+.footer-info {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+}
+
+.footer-logo i {
+    font-size: 2rem;
+    color: var(--color-bordo);
+}
+
+.footer-logo h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.footer-info p {
+    color: var(--color-gris-medium);
+    max-width: 400px;
+    text-align: center;
+}
+
+.footer-contact {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-contact h4 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-white);
+    text-align: center;
+}
+
+.footer-contact p {
+    color: var(--color-gris-medium);
+    margin-bottom: var(--spacing-xs);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.footer-contact i {
+    color: var(--color-bordo);
+    width: 20px;
+    text-align: center;
+}
+
+.footer-bottom {
+    padding: var(--spacing-md) 0;
+    width: 100%;
+}
+
+.footer-bottom .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.footer-bottom p {
+    color: var(--color-gris-medium);
+    text-align: center;
+    width: 100%;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    width: 100%;
+}
+
+.footer-links a {
+    color: var(--color-gris-medium);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    text-align: center;
+}
+
+.footer-links a:hover {
+    color: var(--color-white);
+}
+
+/* ==========================================================================
+   BOTÓN VOLVER ARRIBA - CORREGIDO
+   ========================================================================== */
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: var(--color-bordo);
+    color: var(--color-white);
+    border: none;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 99;
+    box-shadow: 0 4px 12px rgba(122, 15, 20, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    background-color: var(--color-bordo-dark);
+    transform: translateY(-5px);
+}
+
+/* ==========================================================================
+   DISEÑO RESPONSIVE MEJORADO
+   ========================================================================== */
+
+/* Pantallas grandes (más de 1200px) */
+@media screen and (min-width: 1201px) {
+    .container {
+        max-width: var(--max-width-xl);
+    }
+}
+
+/* Laptop (992px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .container {
+        max-width: var(--max-width-lg);
+        padding: 0 var(--spacing-md);
+    }
+    
+    .legal-section {
+        max-width: 900px;
+    }
+    
+    .nav-link {
+        min-width: 160px;
+    }
+}
+
+/* Tablet horizontal (768px - 991px) */
+@media screen and (max-width: 991px) {
+    .container {
+        max-width: var(--max-width-md);
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .legal-section {
+        max-width: 800px;
+        padding: var(--spacing-md);
+    }
+    
+    .nav-links {
+        max-width: 700px;
+    }
+    
+    .nav-link {
+        min-width: 140px;
+        padding: var(--spacing-sm) var(--spacing-sm);
+    }
+    
+    .footer-top .container {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+    
+    .footer-info, .footer-contact {
+        max-width: 500px;
+    }
+}
+
+/* Tablet vertical / Móvil grande (576px - 767px) */
+@media screen and (max-width: 767px) {
+    :root {
+        --spacing-md: 1.5rem;
+        --spacing-lg: 2rem;
+        --spacing-xl: 3rem;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .logo-section {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-sm);
+    }
+    
+    .logo-text h1 {
+        font-size: 1.6rem;
+    }
+    
+    .header-note p {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .nav-link {
+        width: 100%;
+        max-width: 300px;
+        min-width: unset;
+        justify-content: center;
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    
+    .legal-section {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .legal-section h2 {
+        font-size: 1.6rem;
+    }
+    
+    .section-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+    }
+    
+    .content-block h3 {
+        font-size: 1.1rem;
+    }
+    
+    .content-block {
+        padding-left: 1rem;
+    }
+    
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+    }
+    
+    .footer-links {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .footer-links a {
+        display: block;
+        padding: 0.25rem 0;
+    }
+}
+
+/* Móvil pequeño (375px - 575px) */
+@media screen and (max-width: 575px) {
+    .container {
+        padding: 0 0.75rem;
+    }
+    
+    .logo-text h1 {
+        font-size: 1.4rem;
+    }
+    
+    .tagline {
+        font-size: 0.8rem;
+    }
+    
+    .legal-section {
+        padding: 1.25rem;
+        border-radius: var(--border-radius);
+    }
+    
+    .legal-section h2 {
+        font-size: 1.4rem;
+    }
+    
+    .section-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    
+    .content-block h3 {
+        font-size: 1rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+    
+    .content-block p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .nav-link {
+        padding: 0.75rem 1rem;
+    }
+    
+    .footer-logo h3 {
+        font-size: 1.2rem;
+    }
+    
+    .footer-contact p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Móvil muy pequeño (hasta 374px) */
+@media screen and (max-width: 374px) {
+    .container {
+        padding: 0 0.5rem;
+    }
+    
+    .logo-text h1 {
+        font-size: 1.3rem;
+    }
+    
+    .legal-section h2 {
+        font-size: 1.3rem;
+    }
+    
+    .legal-section {
+        padding: 1rem;
+    }
+    
+    .nav-link {
+        font-size: 0.9rem;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.9rem;
+    }
+    
+    .back-to-top {
+        bottom: 15px;
+        right: 15px;
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Ajustes para pantallas muy altas */
+@media screen and (min-height: 900px) and (min-width: 1200px) {
+    .legal-content {
+        padding-top: 2rem;
+    }
+    
+    .legal-section {
+        margin-bottom: 3rem;
+    }
+}
+
+/* Ajustes para modo paisaje en móviles */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    .main-header {
+        padding: 0.75rem 0;
+    }
+    
+    .logo-section {
+        flex-direction: row;
+        justify-content: center;
+        margin-bottom: 0.5rem;
+    }
+    
+    .logo-text {
+        text-align: left;
+        margin-left: 1rem;
+    }
+    
+    .nav-links {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 0.5rem;
+    }
+    
+    .nav-link {
+        min-width: 180px;
+        flex-shrink: 0;
+    }
+    
+    .legal-section {
+        margin-bottom: 1.5rem;
+        padding: 1rem;
+    }
+}
+
+/* ==========================================================================
+   ANIMACIONES Y EFECTOS
+   ========================================================================== */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.legal-section {
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+/* Retraso escalonado para las secciones */
+.legal-section:nth-child(1) { animation-delay: 0.1s; }
+.legal-section:nth-child(2) { animation-delay: 0.2s; }
+.legal-section:nth-child(3) { animation-delay: 0.3s; }
+.legal-section:nth-child(4) { animation-delay: 0.4s; }
+
+/* ==========================================================================
+   MEJORAS DE ACCESIBILIDAD Y UTILIDAD
+   ========================================================================== */
+
+/* Mejorar el enfoque para accesibilidad */
+a:focus,
+button:focus,
+.nav-link:focus {
+    outline: 2px solid var(--color-bordo);
+    outline-offset: 2px;
+}
+
+/* Evitar desbordamientos de texto */
+p, h1, h2, h3, h4, li {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+/* Asegurar que las imágenes sean responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================================================
+   ESTILOS PARA IMPRESIÓN
+   ========================================================================== */
+
+@media print {
+    .main-header, .legal-nav, .main-footer, .back-to-top {
+        display: none;
+    }
+    
+    .legal-section {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        page-break-inside: avoid;
+        margin-bottom: 1.5rem;
+    }
+    
+    body {
+        color: #000;
+        font-size: 12pt;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    .legal-section {
+        max-width: 100%;
+        padding: 1rem;
+    }
+    
+    a {
+        color: #000;
+        text-decoration: none;
+    }
+    
+    .content-block {
+        border-left: 2px solid #000;
+    }
+}
+
+/* ==========================================================================
+   CLASES DE UTILIDAD PARA CENTRADO PERFECTO
+   ========================================================================== */
+
+.centered-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.w-100 {
+    width: 100%;
+}

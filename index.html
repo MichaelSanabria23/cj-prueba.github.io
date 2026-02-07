@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CJ - Courier Internacional y Casillas Virtuales</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <!-- Logo como imagen SVG en línea -->
+                <i class="fas fa-shipping-fast"></i>
+                <div class="logo-text">
+                    <span>CJ COURIER</span>
+                    <span>Envíos internacionales rápidos y seguros</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#como-funciona">Cómo funciona</a>
+                <a href="#tarifas">Tarifas</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            
+            <div class="header-buttons">
+                <a href="login.html" class="btn btn-secondary btn-small">Ingresar</a>
+                <a href="registro.html" class="btn btn-primary btn-small">Registrarse</a>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#como-funciona">Cómo funciona</a></li>
+                <li><a href="#tarifas">Tarifas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="mobile-buttons">
+                <a href="login.html" class="btn btn-secondary">Ingresar</a>
+                <a href="registro.html" class="btn btn-primary">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Comprá en tiendas internacionales y recibí en Paraguay sin complicaciones.</h1>
+                <p>Casillas virtuales, compras asistidas y seguimiento seguro de tus paquetes.</p>
+                <a href="https://wa.me/595991316051?text=Hola%20quiero%20crear%20mi%20casilla%20en%20CJ%20Courier" class="btn btn-outline">Crear mi casilla</a>
+            </div>
+            <div class="hero-illustration">
+                <img src="img/avion.jpg" alt="Entrega de paquete" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="steps section-padding" id="como-funciona">
+        <div class="container">
+            <h2 class="section-title">Cómo funciona</h2>
+            <p class="section-subtitle">Un proceso simple y seguro para recibir tus compras internacionales en Paraguay</p>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3>Registrate</h3>
+                    <p>Crea tu cuenta gratuita y recibe tu dirección de casilla virtual en USA, China o Europa.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Comprá</h3>
+                    <p>Realiza tus compras en tiendas internacionales y usa la dirección de tu casilla virtual.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>Recibí</h3>
+                    <p>Nosotros recibimos, consolidamos y enviamos tus paquetes directamente a tu domicilio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios principales -->
+    <section class="services section-padding" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Servicios principales</h2>
+            <p class="section-subtitle">Soluciones de logística internacional adaptadas a tus necesidades</p>
+            
+            <div class="services-container">
+                <div class="service">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Envío aéreo</h3>
+                    <p>Entrega rápida y segura de tus paquetes por vía aérea con seguimiento en tiempo real.</p>
+                    <a href="detalles.html?servicio=aereo" class="btn btn-secondary">Ver detalles</a>
+                </div>
+                
+                <div class="service">
+                    <div class="service-icon">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <h3>Envío marítimo</h3>
+                    <p>Solución económica para envíos de mayor volumen o peso con tiempos optimizados.</p>
+                    <a href="detalles.html?servicio=maritimo" class="btn btn-secondary">Ver detalles</a>
+                </div>
+                
+                <div class="service">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Compramos por vos</h3>
+                    <p>Te asistimos en la compra de productos en tiendas que no aceptan tarjetas internacionales.</p>
+                    <a href="detalles.html?servicio=compramos" class="btn btn-secondary">Ver detalles</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifas destacadas -->
+    <section class="rates section-padding" id="tarifas">
+        <div class="container">
+            <h2 class="section-title">Tarifas destacadas</h2>
+            <p class="section-subtitle">Precios competitivos para las rutas más populares</p>
+            
+            <div class="rates-container">
+                <div class="rate-card">
+                    <div class="rate-header">
+                        <h3><i class="fas fa-flag-usa"></i> Miami - USA</h3>
+                    </div>
+                    <div class="rate-body">
+                        <div class="price">$18.50 <span>por kg</span></div>
+                        <div class="benefits">
+                            <div class="benefit"><i class="fas fa-check-circle"></i> 5-7 días hábiles</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Seguro incluido</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Consolidación gratuita</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Seguimiento en tiempo real</div>
+                        </div>
+                        <a href="https://wa.me/595991316051?text=Hola%20quiero%20mi%20casilla%20para%20Miami-USA" class="btn btn-primary">Quiero mi casilla</a>
+                    </div>
+                </div>
+                
+                <div class="rate-card">
+                    <div class="rate-header">
+                        <h3><i class="fas fa-flag"></i> China</h3>
+                    </div>
+                    <div class="rate-body">
+                        <div class="price">$15.90 <span>por kg</span></div>
+                        <div class="benefits">
+                            <div class="benefit"><i class="fas fa-check-circle"></i> 10-14 días hábiles</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Inspección de calidad</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Traducción de descripciones</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Almacenamiento 30 días</div>
+                        </div>
+                        <a href="https://wa.me/595991316051?text=Hola%20quiero%20mi%20casilla%20para%20China" class="btn btn-primary">Quiero mi casilla</a>
+                    </div>
+                </div>
+                
+                <div class="rate-card">
+                    <div class="rate-header">
+                        <h3><i class="fas fa-flag"></i> España</h3>
+                    </div>
+                    <div class="rate-body">
+                        <div class="price">$21.30 <span>por kg</span></div>
+                        <div class="benefits">
+                            <div class="benefit"><i class="fas fa-check-circle"></i> 7-10 días hábiles</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> IVA gestionado</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Soporte multilingüe</div>
+                            <div class="benefit"><i class="fas fa-check-circle"></i> Envío express disponible</div>
+                        </div>
+                        <a href="https://wa.me/595991316051?text=Hola%20quiero%20mi%20casilla%20para%20España" class="btn btn-primary">Quiero mi casilla</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confianza / Prueba social -->
+    <section class="trust section-padding">
+        <div class="container">
+            <div class="trust-container">
+                <div class="trust-item">
+                    <div class="trust-number">+6.000</div>
+                    <div class="trust-text">paquetes entregados</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">+200</div>
+                    <div class="trust-text">clientes satisfechos</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">+3</div>
+                    <div class="trust-text">casillas virtuales</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marcas populares -->
+    <section class="brands section-padding">
+        <div class="container">
+            <h2 class="section-title">Compramos desde las mejores tiendas</h2>
+            <p class="section-subtitle">Tus compras internacionales favoritas a solo un clic de distancia</p>
+            
+            <div class="brands-container">
+                <a href="https://www.amazon.com" target="_blank" class="brand-link">
+                    <img src="img/logo-amazon.jpg" alt="Amazon" class="brand-logo">
+                </a>
+                <a href="https://www.aliexpress.com" target="_blank" class="brand-link">
+                    <img src="img/aliexpress-logo.png" alt="AliExpress" class="brand-logo">
+                </a>
+                <a href="https://www.ebay.com" target="_blank" class="brand-link">
+                    <img src="img/ebay-logo.png" alt="eBay" class="brand-logo">
+                </a>
+                <a href="https://www.shein.com" target="_blank" class="brand-link">
+                    <img src="img/shein-logo.png" alt="Shein" class="brand-logo">
+                </a>
+                <a href="https://www.temu.com" target="_blank" class="brand-link">
+                    <img src="img/temu-logo.png" alt="Temu" class="brand-logo">
+                </a>
+                <a href="https://www.etsy.com" target="_blank" class="brand-link">
+                    <img src="img/etsy-logo.png" alt="Etsy" class="brand-logo">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta section-padding">
+        <div class="container">
+            <h2>Comprá sin límites. Recibí sin complicaciones.</h2>
+            <p>Únete a nuestra comunidad de compradores internacionales y disfruta de una experiencia de logística sin preocupaciones.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/595991316051?text=Hola%20CJ%20COURIER,%20me%20interesa%20saber%20más%20sobre%20sus%20servicios" class="btn btn-outline">Contactanos</a>
+                <a href="registro.html" class="btn btn-primary">Registrate ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <a href="#" class="logo">
+                            <img src="img/Logo-CJ.png" alt="CJ Coider Courier">
+                            <div class="logo-text">
+                                <span>CJ COURIER</span>
+                                <span>Envios internacionales rápidos y seguros</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/cjcourrier"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/cj_courierr"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@cjcourierpy?lang=es"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/595991316051?text=Hola%20CJ%20COURIER,%20me%20interesa%20saber%20más%20sobre%20sus%20servicios"><i class="fab fa-whatsapp"></i></a>
+
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> América, Luque 110919, Paraguay</li>
+                        <li><i class="fas fa-phone"></i> +595 991 316 051</li>
+                        <li><i class="fas fa-envelope"></i> info@cjcourrier.com</li>
+                        <li><i class="fas fa-clock"></i> Lun-Vie: 8:00-18:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Empresa</h3>
+                    <ul>
+                        <li><a href="nosotros-FAQ.html">Nosotros</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#tarifas">Tarifas</a></li>
+                        <li><a href="#como-funciona">Cómo funciona</a></li>
+                        <li><a href="nosotros-FAQ.html#faq">Preguntas frecuentes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="legal.html">Términos y condiciones</a></li>
+                        <li><a href="legal.html">Política de privacidad</a></li>
+                        <li><a href="legal.html">Política de envíos</a></li>
+                        <li><a href="legal.html">Aviso legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CJ Courier Internacional. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/595991316051?text=Hola%20CJ%20COURIER,%20me%20interesa%20información%20sobre%20sus%20servicios" target="_blank" class="whatsapp-button" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="js/script.js"></script>
+    <script src="js/servicios-data.js"></script>
+</body>
+</html>

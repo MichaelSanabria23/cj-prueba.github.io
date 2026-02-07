@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Servicio | CJ Courier Internacional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- IMPORTANTE: Verifica que la ruta sea correcta -->
+    <link rel="stylesheet" href="css/detalles.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logo-icon">🚚</div>
+                    <div class="logo-text">
+                        <h1>CJ Courier <span class="highlight">Internacional</span></h1>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumbs dinámicos -->
+    <nav class="breadcrumbs">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li id="breadcrumb-service">Servicio</li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="service-detail">
+        <div class="container">
+            <!-- Título dinámico -->
+            <header class="service-header">
+                <div class="service-icon-large" id="service-icon-large">
+                    <!-- Icono se cargará dinámicamente -->
+                </div>
+                <h1 class="service-title" id="service-title">Cargando servicio...</h1>
+                <p class="service-subtitle" id="service-subtitle"></p>
+            </header>
+
+            <!-- Contenido del servicio -->
+            <div class="service-content" id="service-content">
+                <div class="loading">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Cargando detalles del servicio...</p>
+                </div>
+            </div>
+
+            <!-- Botones de acción -->
+            <div class="action-buttons">
+                <a href="index.html" class="btn btn-primary">
+                    <i class="fas fa-arrow-left"></i> Volver
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 CJ Courier Internacional. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- IMPORTANTE: Verifica que el orden y rutas sean correctas -->
+    <script src="js/detalles.js"></script>
+</body>
+</html>
